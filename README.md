@@ -14,4 +14,8 @@
 
 ## 开发
 
-工作页脚本以 scripts/.workbench/page-script.js 为准。发布时将脚本同步回 HTML 模板，再生成 ZIP。tests 中的 Python 测试使用独立端口和临时文档，浏览器测试需 Node、Playwright 和 Edge。主题图片在正式开源前应逐项核实授权。
+工作页脚本以 `agent-output-optimizer/scripts/.workbench/page-script.js` 为准。运行 `python release.py build` 同步 HTML 模板并构建 ZIP。`tests` 中的 Python 测试使用独立端口和临时文档，浏览器测试需 Node.js、Playwright 和 Edge。
+
+## 许可证
+
+代码和文档以 [MIT](./LICENSE) 发布。主题图片随包提供，保留各自的权利归属。[首版发布说明](./RELEASE-NOTES.md)
