@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Output Optimizer"
+  short_description: "将报告、策划和长文转为可编辑、可自动保存的本地工作页"
+  default_prompt: "使用 $agent-output-optimizer 把这份内容整理成工作页，在当前对话右侧打开并提供编辑链接。"
