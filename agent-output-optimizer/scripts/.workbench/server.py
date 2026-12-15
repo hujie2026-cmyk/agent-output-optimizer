@@ -659,7 +659,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/health":
             return self.reply(200, {"service": SERVICE_NAME, "instanceId": INSTANCE_ID, "packageId": PACKAGE_ID, "ok": True, "port": PORT, "build": BUILD, "hotkeyError": HUB.hotkey_error, "externalWindow": EDGE.status()})
         if path == "/workbench.js":
-            return self.reply_file(200, (Path(__file__).parent / "page-script.js").read_bytes(), "application/javascript; charset=utf-8")
+            return self.reply_file(200, b"\n".join((Path(__file__).parent / name).read_bytes() for name in ("page-script.js","developer-contact.js")), "application/javascript; charset=utf-8")
         if path == "/view" or path.startswith("/view/"):
             return self.serve_view()
         if path == "/open-pending":

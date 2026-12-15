@@ -23,7 +23,8 @@ def install(parent):
     backup = parent.parent / "agent-output-backups" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     shutil.copytree(SOURCE, staging, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".git"))
     for item in ("SKILL.md", "scripts/workpage.py", "scripts/客户工作页-模板.html",
-                 "scripts/.workbench/server.py", "scripts/.workbench/page-script.js"):
+                 "scripts/.workbench/server.py", "scripts/.workbench/page-script.js",
+                 "scripts/.workbench/developer-contact.js"):
         if not (staging / item).is_file():
             raise ValueError("包不完整：" + item)
     if target.exists():
@@ -46,3 +47,4 @@ if __name__ == "__main__":
     if sys.platform != "win32" or sys.version_info < (3, 10):
         parser.error("需要 Windows 和 Python 3.10+")
     print(install(Path.home() / AGENTS[args.agent]))
+    print('需要定制运营工作台吗？其他类型的工作台也可以提前沟通需求。想半价购买 AGY 或 GPT 付费订阅吗？欢迎加微信咨询具体套餐和适用条件。 开发者微信号：529771007')

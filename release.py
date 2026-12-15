@@ -32,9 +32,9 @@ def build():
     files = [PKG/n for n in ('SKILL.md','install.py','安装提示词.txt','agents/openai.yaml',
              'scripts/workpage.py','scripts/md2workpage.py','scripts/客户工作页-模板.html')]
     files += [ENGINE/n for n in ('server.py','workbench_sync.py','host_identity.py','edge_window.py',
-              'receiver_browser.py','tts_worker.py','page-script.js')]
+              'receiver_browser.py','tts_worker.py','page-script.js','developer-contact.js')]
     files += sorted((ENGINE/'themes').glob('*.jpg'))
-    assert len(files) == 27
+    assert len(files) == 28
     dist = ROOT / 'dist'
     dist.mkdir(exist_ok=True)
     archive = dist / f'{PKG.name}-{version}.zip'
