@@ -47,4 +47,4 @@ if __name__ == "__main__":
     if sys.platform != "win32" or sys.version_info < (3, 10):
         parser.error("需要 Windows 和 Python 3.10+")
     print(install(Path.home() / AGENTS[args.agent]))
-    print('需要定制运营工作台吗？其他类型的工作台也可以提前沟通需求。想半价购买 AGY 或 GPT 付费订阅吗？欢迎加微信咨询具体套餐和适用条件。 开发者微信号：529771007')
+    print('使用过程中有不太顺利的，可以找我直接交流。想半价购买 AGY 或 GPT 付费订阅，也可以咨询我。 微信号：529771007')

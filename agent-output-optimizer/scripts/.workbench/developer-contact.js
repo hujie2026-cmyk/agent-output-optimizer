@@ -8,9 +8,9 @@
   card.setAttribute('aria-label', '开发者联系方式');
   card.setAttribute('aria-live', 'polite');
   card.style.cssText = 'position:fixed;z-index:2147483646;right:12px;bottom:12px;box-sizing:border-box;width:min(352px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;border:1px solid #cbd6e7;border-radius:15px;padding:18px;background:#fff;color:#26334b;font:14px/1.6 "Microsoft YaHei",sans-serif;box-shadow:0 8px 34px #192b5230;text-align:left';
-  card.innerHTML = '<strong style="font-size:17px;color:#1a325b">需要定制运营工作台吗？</strong>'
-    + '<div style="margin:8px 0">开发者提供工作台定制服务，其他类型的工作台也可以提前沟通需求。<br><br>想半价购买 AGY 或 GPT 付费订阅吗？欢迎加微信咨询具体套餐和适用条件。</div>'
-    + '<strong style="user-select:text">开发者微信号：529771007</strong>'
+  card.innerHTML = '<strong style="font-size:15px;color:#1a325b">使用过程中有不太顺利的，可以找我直接交流。</strong>'
+    + '<div style="margin:8px 0">想半价购买 AGY 或 GPT 付费订阅，也可以咨询我。</div>'
+    + '<strong style="user-select:text">微信号：529771007</strong>'
     + '<div style="display:flex;gap:10px;margin-top:12px"><button type="button">复制微信号</button><button type="button">知道了</button></div>';
   const [copy, close] = card.querySelectorAll('button');
   for (const button of [copy, close]) {
